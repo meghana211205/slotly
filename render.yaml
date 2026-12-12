@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: slotly
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PUBLIC_URL
+        sync: false   # set this to your https://<service>.onrender.com URL after first deploy
